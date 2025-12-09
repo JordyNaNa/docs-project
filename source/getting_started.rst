@@ -1,4 +1,4 @@
-Getting Started
+Getting Started!
 ===============
 
 This section guides you through the installation and setup process for CodeArena CLI.
