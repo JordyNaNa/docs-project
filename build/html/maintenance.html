@@ -20,7 +20,7 @@
     <link rel="author" title="About these documents" href="about.html" />
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
-    <link rel="next" title="FAQ" href="faq.html" />
+    <link rel="next" title="Contribution Guidelines" href="contributing.html" />
     <link rel="prev" title="Configuration Guide" href="configuration.html" /> 
 </head>
 
@@ -56,6 +56,7 @@
 <li class="toctree-l2"><a class="reference internal" href="#common-issues">Common Issues</a></li>
 </ul>
 </li>
+<li class="toctree-l1"><a class="reference internal" href="contributing.html">Contribution Guidelines</a></li>
 <li class="toctree-l1"><a class="reference internal" href="faq.html">FAQ</a></li>
 <li class="toctree-l1"><a class="reference internal" href="releases.html">Release Notes</a></li>
 </ul>
@@ -89,16 +90,17 @@
 <section id="routine-maintenance">
 <h2>Routine Maintenance<a class="headerlink" href="#routine-maintenance" title="Link to this heading"></a></h2>
 <ul class="simple">
-<li><p><strong>Log Cleaning</strong>: Check the <code class="docutils literal notranslate"><span class="pre">/logs</span></code> directory periodically and remove old execution logs.</p></li>
-<li><p><strong>Update Dependencies</strong>: Run <code class="docutils literal notranslate"><span class="pre">pip</span> <span class="pre">list</span> <span class="pre">--outdated</span></code> to check for library updates.</p></li>
+<li><p><strong>Log Cleaning</strong>: Check the application logs periodically and clear old entries if necessary.</p></li>
+<li><p><strong>Update Dependencies</strong>: Run <code class="docutils literal notranslate"><span class="pre">npm</span> <span class="pre">outdated</span></code> to check for package updates, and <code class="docutils literal notranslate"><span class="pre">npm</span> <span class="pre">update</span></code> to apply them.</p></li>
 </ul>
 </section>
 <section id="common-issues">
 <h2>Common Issues<a class="headerlink" href="#common-issues" title="Link to this heading"></a></h2>
-<p><strong>Error: &quot;GCC not found&quot;</strong>
-* Ensure GCC is added to your system's PATH environment variable.</p>
+<p><strong>Error: &quot;javac&quot; or &quot;java&quot; command not found</strong>
+* Ensure the <strong>JDK (Java Development Kit)</strong> is installed and added to your system's PATH environment variable.</p>
 <p><strong>Server fails to start</strong>
-* Check if port 5000 is already in use by another application.</p>
+* Check if port <strong>3000</strong> (or the port defined in your <code class="docutils literal notranslate"><span class="pre">.env</span></code> file) is already in use by another application.
+* Verify that you have installed all dependencies using <code class="docutils literal notranslate"><span class="pre">npm</span> <span class="pre">install</span></code>.</p>
 </section>
 </section>
 
@@ -107,7 +109,7 @@
           </div>
           <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
         <a href="configuration.html" class="btn btn-neutral float-left" title="Configuration Guide" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
-        <a href="faq.html" class="btn btn-neutral float-right" title="FAQ" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+        <a href="contributing.html" class="btn btn-neutral float-right" title="Contribution Guidelines" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
 
   <hr/>

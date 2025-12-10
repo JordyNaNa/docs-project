@@ -14,9 +14,12 @@ Executes the provided code snippet and returns the output.
   .. code-block:: json
 
      {
-       "language": "c",
-       "code": "#include <stdio.h>..."
+       "language": "javascript",
+       "code": "console.log('Hello, CodeArena!');"
      }
+
+  .. note::
+     Supported values for ``language`` are **"javascript"** and **"java"**.
 
 * **Response (JSON):**
 
@@ -24,5 +27,5 @@ Executes the provided code snippet and returns the output.
 
      {
        "status": "success",
-       "output": "Hello, World!"
+       "output": "Hello, CodeArena!"
      }

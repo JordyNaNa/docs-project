@@ -8,7 +8,7 @@ Goal
 Our primary goal is to build a web-based environment where users can practice and learn command-line operations effectively.
 
 Key Objectives:
-* **Multi-language Support**: implementing the backend using (Python, Node.js, etc) and frontend with (HTML/CSS/JS).
+* **Multi-language Support**: implementing the backend using (JS, Java) and frontend with (HTML/CSS/JS).
 * **Interactive Learning**: Providing real-time feedback for command inputs.
 * **Accessibility**: Making CLI education accessible to beginners without complex local setups.
 

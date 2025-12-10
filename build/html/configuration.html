@@ -56,6 +56,7 @@
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="maintenance.html">Maintenance and Troubleshooting</a></li>
+<li class="toctree-l1"><a class="reference internal" href="contributing.html">Contribution Guidelines</a></li>
 <li class="toctree-l1"><a class="reference internal" href="faq.html">FAQ</a></li>
 <li class="toctree-l1"><a class="reference internal" href="releases.html">Release Notes</a></li>
 </ul>
@@ -88,16 +89,19 @@
 <h1>Configuration Guide<a class="headerlink" href="#configuration-guide" title="Link to this heading"></a></h1>
 <section id="environment-variables">
 <h2>Environment Variables<a class="headerlink" href="#environment-variables" title="Link to this heading"></a></h2>
-<p>You can configure the application using a <code class="docutils literal notranslate"><span class="pre">.env</span></code> file or environment variables.</p>
+<p>You can configure the application using a <code class="docutils literal notranslate"><span class="pre">.env</span></code> file in the project root.</p>
 <ul class="simple">
-<li><p><code class="docutils literal notranslate"><span class="pre">DEBUG</span></code>: Set to <code class="docutils literal notranslate"><span class="pre">True</span></code> for development mode.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">PORT</span></code>: The port number the server listens on (default: 5000).</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">SECRET_KEY</span></code>: Used for session security.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">NODE_ENV</span></code>: Set to <code class="docutils literal notranslate"><span class="pre">development</span></code> for debug mode or <code class="docutils literal notranslate"><span class="pre">production</span></code> for deployment.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">PORT</span></code>: The port number the web server listens on (default: 3000).</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">DATABASE_URL</span></code>: Connection string for the database (used by the backend server).</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">JWT_SECRET</span></code>: Secret key used for signing authentication tokens.</p></li>
 </ul>
 </section>
 <section id="default-settings">
 <h2>Default Settings<a class="headerlink" href="#default-settings" title="Link to this heading"></a></h2>
-<p>By default, the application allows execution of C and Python code. To enable Java support, ensure JDK is installed and update <code class="docutils literal notranslate"><span class="pre">config.py</span></code>.</p>
+<p>By default, the application is configured to execute <strong>JavaScript</strong> and <strong>Java</strong> code.
+(Note: Python and C are not supported).</p>
+<p>To run Java code, ensure that the <strong>JDK (Java Development Kit)</strong> is installed and accessible in your system path.</p>
 </section>
 </section>
 

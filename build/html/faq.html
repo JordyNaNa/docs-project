@@ -21,7 +21,7 @@
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
     <link rel="next" title="Release Notes" href="releases.html" />
-    <link rel="prev" title="Maintenance and Troubleshooting" href="maintenance.html" /> 
+    <link rel="prev" title="Contribution Guidelines" href="contributing.html" /> 
 </head>
 
 <body class="wy-body-for-nav"> 
@@ -52,6 +52,7 @@
 <li class="toctree-l1"><a class="reference internal" href="api.html">API Reference</a></li>
 <li class="toctree-l1"><a class="reference internal" href="configuration.html">Configuration Guide</a></li>
 <li class="toctree-l1"><a class="reference internal" href="maintenance.html">Maintenance and Troubleshooting</a></li>
+<li class="toctree-l1"><a class="reference internal" href="contributing.html">Contribution Guidelines</a></li>
 <li class="toctree-l1 current"><a class="current reference internal" href="#">FAQ</a></li>
 <li class="toctree-l1"><a class="reference internal" href="releases.html">Release Notes</a></li>
 </ul>
@@ -84,18 +85,18 @@
 <h1>FAQ<a class="headerlink" href="#faq" title="Link to this heading"></a></h1>
 <p>Frequently Asked Questions</p>
 <p>Q: Can I run this on Windows?
-A: Yes, CodeArena CLI supports Windows, macOS, and Linux. Ensure you have the necessary compilers installed.</p>
+A: Yes, CodeArena CLI supports Windows, macOS, and Linux. Ensure you have <strong>Node.js</strong> and the <strong>JDK (Java Development Kit)</strong> installed on your system.</p>
 <p>Q: Is the code execution safe?
-A: We use basic subprocess isolation, but strictly recommend running this tool in a local or containerized environment (Docker) for maximum security.</p>
+A: We use <strong>Docker containers</strong> to isolate code execution. We strictly recommend running this tool in a containerized environment (using the provided <code class="docutils literal notranslate"><span class="pre">docker-compose.yml</span></code>) for maximum security.</p>
 <p>Q: How do I add a new language?
-A: You can extend the <code class="docutils literal notranslate"><span class="pre">Executor</span></code> class in the backend to support additional languages like C++ or Ruby.</p>
+A: You can extend the execution service in the <strong>Node.js backend</strong> (<code class="docutils literal notranslate"><span class="pre">codearena-server</span></code>) to support additional languages. You will also need to update the Docker configuration to include the necessary compilers or interpreters for the new language.</p>
 </section>
 
 
            </div>
           </div>
           <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
-        <a href="maintenance.html" class="btn btn-neutral float-left" title="Maintenance and Troubleshooting" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="contributing.html" class="btn btn-neutral float-left" title="Contribution Guidelines" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
         <a href="releases.html" class="btn btn-neutral float-right" title="Release Notes" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
 

@@ -4,7 +4,9 @@
 Welcome to CodeArena CLI's documentation!
 =========================================
 
-CodeArena CLI is a web-based project designed to facilitate the learning of command-line interfaces (CLI) using multiple programming languages.
+CodeArena CLI is a modular, extensible command-line toolkit built with **Node.js**. 
+It integrates with a modern **Next.js** web interface and uses **Docker** for secure code execution, currently supporting **Java** and **JavaScript**.
+
 This documentation covers the project's installation, usage instructions, technical details, and API references.
 
 .. toctree::
