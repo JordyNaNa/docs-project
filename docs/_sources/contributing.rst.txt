@@ -13,5 +13,5 @@ How to Contribute
 
 Coding Standards
 ----------------
-* Follow **PEP 8** style guide for Python code.
+* Follow standard **JavaScript** and **Java** coding conventions.
 * Document any new functions or classes using docstrings.

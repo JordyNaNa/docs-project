@@ -56,6 +56,7 @@
 <li class="toctree-l1"><a class="reference internal" href="api.html">API Reference</a></li>
 <li class="toctree-l1"><a class="reference internal" href="configuration.html">Configuration Guide</a></li>
 <li class="toctree-l1"><a class="reference internal" href="maintenance.html">Maintenance and Troubleshooting</a></li>
+<li class="toctree-l1"><a class="reference internal" href="contributing.html">Contribution Guidelines</a></li>
 <li class="toctree-l1"><a class="reference internal" href="faq.html">FAQ</a></li>
 <li class="toctree-l1"><a class="reference internal" href="releases.html">Release Notes</a></li>
 </ul>
@@ -88,18 +89,19 @@
 <h1>Technical Overview<a class="headerlink" href="#technical-overview" title="Link to this heading"></a></h1>
 <section id="architecture">
 <h2>Architecture<a class="headerlink" href="#architecture" title="Link to this heading"></a></h2>
-<p>CodeArena CLI follows a standard Model-View-Controller (MVC) pattern.</p>
+<p>CodeArena CLI follows a modern monolithic architecture divided into three main components:</p>
 <ul class="simple">
-<li><p><strong>Frontend</strong>: HTML5, CSS3, JavaScript for the interactive terminal interface.</p></li>
-<li><p><strong>Backend</strong>: Python (Flask/Django) handles requests and code execution logic.</p></li>
-<li><p><strong>Sandbox</strong>: Uses isolated subprocesses to safely execute user-submitted code.</p></li>
+<li><p><strong>Frontend (Web)</strong>: Built with <strong>Next.js</strong> (<cite>codearena-web</cite>), providing a responsive user interface for the platform.</p></li>
+<li><p><strong>Backend (Server)</strong>: Built with <strong>Node.js</strong> and <strong>Express</strong> (<cite>codearena-server</cite>), handling API requests, authentication, and database interactions.</p></li>
+<li><p><strong>CLI</strong>: Built with the <strong>oclif</strong> framework (<cite>codearena-cli</cite>), allowing users to interact with the platform directly from the terminal.</p></li>
 </ul>
 </section>
 <section id="core-components">
 <h2>Core Components<a class="headerlink" href="#core-components" title="Link to this heading"></a></h2>
 <ul class="simple">
-<li><p><strong>Command Parser</strong>: Interprets simulated shell commands (ls, cd, mkdir).</p></li>
-<li><p><strong>Compiler/Interpreter Interface</strong>: Bridges the web interface with local compilers (GCC, Python interpreter).</p></li>
+<li><p><strong>Infrastructure</strong>: Uses <strong>Docker</strong> to containerize the application and provide isolated environments for code execution.</p></li>
+<li><p><strong>Execution Engine</strong>: Supports compiling and running <strong>Java</strong> and <strong>JavaScript</strong> code securely.</p></li>
+<li><p><strong>Database</strong>: Uses an ORM (Sequelize) for structured data management and persistence.</p></li>
 </ul>
 </section>
 </section>

@@ -1,19 +1,37 @@
 How to Use
 ==========
 
-Running the Server
-------------------
-To start the CodeArena CLI web server, run the following command in your terminal:
+This section explains how to launch the web interface and interact with the CodeArena platform.
 
-.. code-block:: bash
+Running the Web Interface
+-------------------------
+To start the CodeArena web client locally, follow these steps:
 
-   python app.py
+1. **Navigate to the web directory:**
+
+   .. code-block:: bash
+
+      cd codearena-web
+
+2. **Install dependencies:**
+
+   .. code-block:: bash
+
+      npm install
+
+3. **Start the development server:**
+
+   .. code-block:: bash
+
+      npm run dev
 
 Once the server is running, open your web browser and navigate to:
-``http://localhost:5000``
+``http://localhost:3000``
 
 Using the Interface
 -------------------
-1. **Select a Language**: Choose C, Python, or Java from the dashboard.
-2. **Type Commands**: Enter CLI commands in the simulated terminal.
-3. **Run Code**: Write your code in the editor and click "Run" to see the output.
+1. **Login / Register**: Create an account or log in to access the dashboard.
+2. **Select a Problem**: Choose a coding challenge from the arena list.
+3. **Write Code**: You can submit solutions in **Java** or **JavaScript**.
+   (Note: Python and C are currently not supported).
+4. **Run & Submit**: Click the "Run" button to test your code against test cases.
